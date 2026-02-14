@@ -2,6 +2,14 @@
 
 A simple CLI tool to convert PDFs to Markdown using Mistral AI's OCR API.
 
+## Why
+
+I like mistral's OCR API, but I don't want to write a script every time I want to use it. And they don't have a nice UI for it.
+
+## How
+
+I just used gemini with opencode. I didn't write any of the code myself. Use with caution.
+
 ## Features
 
 - Converts PDFs (local or URL) to Markdown.
